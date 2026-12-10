@@ -1,5 +1,5 @@
 game:GetService("StarterGui"):SetCore("SendNotification", { 
-	Title = "Admin67";
+	Title = "Admin";
 	Text = "Loaded. Now Go Rekt da kids.";
 	Icon = "rbxthumb://type=Asset&id=122307476290049&w=150&h=150"})
 Duration = 15
@@ -126,8 +126,9 @@ end
 loadstring(game:HttpGet("https://scriptblox.com/raw/Universal-Script-anti-fling-235338"))()
 	end)
 
-	SettingsTab:NewButton("Verify Badge", "Client Sided Verify badge", function()
-		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Client%20sided%20Verify%20badge.lua"))()
+	SettingsTab:NewButton("Click Fling", "Very good for scripts that has you shoot", function()
+		
+loadstring(game:HttpGet("https://github.com/xaviersupreme/nbf9000/releases/latest/download/nbf9000.client.luau"))()
 	end)
 		SettingsTab:NewButton("Toggle Fling Type", "Fling v1 / Fling v2 / Nothing", function()
 			if Global.FlingType == 'Nothing' then
@@ -683,10 +684,11 @@ loadstring(game:HttpGet("https://paster.net/raw/rk4rPRrpWx"))()
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Gentleman%20Killbot.lua"))()
 	end)
 
-	ScriptsTab:NewButton("Aiju Love Trap Rifle", "Pretty fire script.", function()
+	ScriptsTab:NewButton("The Angel", "An og UTG script", function()
 		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
-		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Aiju%20Love%20Trap%20Rifle.lua"))()
+		
+loadstring(game:HttpGet("https://raw.githubusercontent.com/gObl00x/Pendulum-Fixed-AND-Others-Scripts/refs/heads/main/The%20Angel"))()
 	end)
 
 	ScriptsTab:NewButton("Amythest Ninja", "So this one is rlly buggy i tried it okaay.", function()
@@ -695,7 +697,7 @@ loadstring(game:HttpGet("https://paster.net/raw/rk4rPRrpWx"))()
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Amythest%20Ninja.lua"))()
 	end)
 
-	ScriptsTab:NewButton("Swat Rifle", "Made it myself its aiju trap rifle but modded.", function()
+	ScriptsTab:NewButton("Swat Rifle", "Basically aiju trap rifle but swat.", function()
 		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Swat%20Rifle.lua"))()
@@ -707,10 +709,11 @@ ScriptsTab:NewButton("Edgelord", "I hope this script is called edgelord.", funct
 	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Edgelord.lua"))()
 end)
 
-ScriptsTab:NewButton("What another one", "I hope this script is called another one.", function()
+ScriptsTab:NewButton("FE Eggman Mech", "Just Eggman Mech.", function()
 	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
 	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
-	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/what%20another%20one.lua"))()
+	
+loadstring(game:HttpGet("https://pastebin.com/raw/PjUZtXvA"))()
 end)
 
 ScriptsTab:NewButton("Jojo Super Gauntlets", "Saitama puncher yuh.", function()
