@@ -1,0 +1,1101 @@
+game:GetService("StarterGui"):SetCore("SendNotification", { 
+	Title = "Freddy";
+	Text = "Loaded. Now Go Rekt da kids.";
+	Icon = "rbxthumb://type=Asset&id=179446620&w=150&h=150"})
+Duration = 15
+
+local Global = getgenv and getgenv() or _G
+local setclipboard = setclipboard or print
+Global.Reanimation = Global.Reanimation or "PermaDeath"
+Global.FlingType = Global.FlingType or 'Mixed'
+
+local Enabled = true
+
+local Players = game:GetService("Players")
+local UserInputService = game:GetService("UserInputService")
+local CoreGui = game:GetService("CoreGui")
+local Lighting = game:GetService('Lighting')
+local TweenService = game:GetService('TweenService')
+
+local Blur = Instance.new("BlurEffect")
+Blur.Size = 1
+
+local Camera = workspace.CurrentCamera
+local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/shidemuri/scripts/main/ui_lib.lua"))()
+
+if not game:IsLoaded() then game.Loaded:Wait() end
+
+do -- UI
+	local Pendulum = Library:New("SIX SEVEN FE Hub")
+	local SettingsTab = Pendulum:NewTab("Settings")
+	local CreditsTab = Pendulum:NewTab("Credits")
+	local OMGFESEX = Pendulum:NewTab("More Scripts")
+	local LOL = Pendulum:NewTab("Bypass Audio Update")
+	local ScriptsTab = Pendulum:NewTab("Scripts") -- dude why u skid
+	local flingtype = SettingsTab:NewLabel('Fling type: ' .. Global.FlingType)
+	SettingsTab:NewLabel('Note: Fling v1 is buggy v2 is the recreated one')
+	local cwScriptsTab = Pendulum:NewTab('More Scripts')
+	local DonutTab = Pendulum:NewTab("More Scripts") -- dude why u skid
+	
+	UserInputService.InputBegan:Connect(function(Input,Typing)
+		if Input.KeyCode == Enum.KeyCode.L and not Typing and UserInputService:IsKeyDown(Enum.KeyCode.LeftShift) then
+			Enabled = not Enabled
+			if Enabled then
+				Pendulum:Show()
+			else
+				Pendulum:Hide()
+			end
+		end
+	end)
+
+	do -- DonutWare
+	DonutTab:NewButton("FE Caducus", "one of c00lkiddk1ng's scripts.", function()
+		
+loadstring(game:HttpGet("https://pastefy.app/awJrO3Q5/raw"))()
+--[[
+warn("<><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><>")	
+
+			warn(">Caducus the Fallen God<")
+	
+warn("Script created by SezHu for public use in Void's Script Builder.")
+
+warn("<><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><>")
+
+
+		>D͕̪͇̪̻̼͙o̶̱̣͙̱̦̚ ͔͈̱̲̆̄ͫ̾n̺͉̻͍̻̂ͦ̓̈ͤ́ơ̮̤̙̯ͤ͐ͬ̏ͥt̞̹̜͇̏ͩ̕ ̙̰̠͕ͤw̘ͨ̑̓̍͋ͩ͌o̡̞̦̜̟̻̐ͨͦ͐ͨ͊͗r̬͊̔̓͑͆̚r̳̬ͤ̓͌̿̅y͜ ̗̭͇͈̖̠̔̌c̨̊̑̔h̳̪͈̟͇̺̱i̻̳̥̭͚̘ͪ͂̄̊̄͒ͨl̝̗̙̀d̜̍ͧ̐̓̒̆͐ͅ,̸͓̠ͨ̍̌ͩ̾ͭ ̷̝͔̺̯̖̰̓͌ͫ͆͋ͩͅt̶̬͍̲̮̹̙͐̃ͭͨ̑hͯ̓̍ḙ̪͍̖͉̾ͨ ̯͙̓ͯ̍̔͡p̟̩ả͏͍̜͖̦̩̣i͏̳̘̝̞ͅṅ̼̯̆̾̉͆̏ͫ ̦͕͊͌̏̀̾̏̀̚w͙̗̝̼̖ͧͪͤ̓̄͐ͅiͧ̎̍͛͡l̡̦̖̦̖̃ͫ͌l̫̪͔̫̮͚͋̚ ̮̣̣͉͉̝̀ͅb̸ͩ́͑͋͗͋̽ë̼̺̱̦͚͕́̈́̈ͨ͞ ̯̦̫̿̓͞o̖̺̟̮͛̋̓͐ͫv̍͊͆ͨ̽e̢͔̱̝ͪ̍ͥͭ͆ͯ̅ͅṛ͔͉̥̬͙̆̌ ̘̖͉̰ͧͦ̈͢s̫̹̯̪͆̓̾͘o̧͙͙̖̗̮͍̹̓ͦ͛͒̔o̪̫͋͌̂̏̄ñ̰̫͎̦̆̓͒̓<
+
+
+		>Y̹̟̼̞̦ͥ̏̓o̗̳̗̭ͨ̆͊̊͌̉ͅͅu̪͒̇͛̚ͅr̟̲͙̹̽̓ ͂͢s̢̞̮̞ͥ̊ͦͯ͋̏t͚͚̺̭̥͓̗ͪ̿ͦ͐r͕͎̰̟̝̦͚ͫͩ̀u͛ͤ͌g͇̼̘̗ͣ̎͂̔̿͋g̙̜͇̼̝͔̋l͗̍̿̇ͧͯ͏̗̞̟̜e͏ ̺̤͍͈ͨ̈́͢i̜̤̤͖͓͕͐͂ͨ̊s̹͚͈̮̦ͬͥ̄̾̆ͧ̚ ̙͚̓̾n͎͓̟̞̺̥̾ͦ̐̂ͧo̾͆͠t̗͙̰̟̫ͦ ̷̰̜͇̣̼̗̐̎̂̚ì̗̼͖̬͎̪̭ͮͩ̓ṋ̝ͣ ͔v̢̮̘̟̾ͨa̵̬̙̻ͤͨ͂͌ͬͅi̱̘͓ͩ͛̇̓ͯ͜n͋̌͛̈́.̰͙ͫ<
+
+
+		>We̛͎͍̥͚͔ͥ̃͂ ̮̥͔̝̟̅̅͌ͭ̃ͯͨ͠s̩͕͕̿̐͒ͦ̐ͪh͓̖̓ͣ̉͒ͬ̋̚a̱̮l̰̲͊̽̂̓̓͗ͅḻ̖̲̞̂̐̿͡ͅ ͚̬̥̹͔͉̥ͦ̚t͔͘a̝̠̮ͥ̍̉͑̀̌͋k̮̳̫͚̱̙͇̄͑̓͆ͩe͚̳̭̥͇̭͗̋̋͌͊̆̉ ͪy͖o͉͖̫͎ͣͬͬͥ̃ṵ̡̻̜ͮ̎̑̉ͯ͋͆ ̶̰̻̬̠̀͗̈́̐ṯ̨ͥͣͮ̊ỏ̶̳̦̘̲͒̈̚̚ ̫͎̪̲͔̮ͨ́̉͂ͯ̿̚͞ͅa͙̯̤̺̹͕͝ ͍̈́͗͛̈́b̫͊̔̔͋͆ͥͮe͆t̩͈̬̖̽ͬt̩̺̗̬͓̟̱ͭe͉͔ͅr̸͐̈́͋̐ ̢͍͉͕͚͚̖͍p͈̝͗̔́̔͌̿l͙̘̪̺͑ͥ́͗̇ͧ͜a̘̝͓̙͖̥ͩ̈c̨͖̫̩̞͇ͮe͉ͧ̌<
+
+
+<><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><>
+
+			<>Controls<>
+			
+	Click: Wretched Row	<> (Can be used during Z)	
+
+	Z: Spectral Sprint <> (supafast)
+	
+	X: Vile Vault <> (D U N K)
+	
+	C: The Spire <> (Explosion at mouse)
+	
+	V: Blot Out The Sun <> (Fragmenting dark meteors)
+	
+	B: Then Make a New One <> (Pew pew laser)
+	
+	N: Capture <> (Mouse on player then press the button)
+	
+	M: The Cataclyst <> (Ready Player One reference ftw. This move will kick you.)
+	
+<><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><>
+]]--
+	end)
+
+	DonutTab:NewButton("FE Homelander", "Superhero.", function()
+		
+loadstring(game:HttpGet("https://raw.githubusercontent.com/giobolqv1/homelander-by-GioBolqv1-/refs/heads/main/homelander.lua"))()
+	end)
+
+	DonutTab:NewButton("Nameless Admin", "Basically HD Admin.", function()
+		
+local u="https://gitlab.com/ltseverydayyou/Nameless-Admin/-/raw/main/Source.lua";local c="NA-split-gitlab/Source.lua";local o,s=pcall(game.HttpGet,game,u);local f,e;if o and type(s)=="string" and s~="" then f,e=loadstring(s);if f and type(writefile)=="function" then if type(makefolder)=="function" then pcall(makefolder,"NA-split-gitlab") end;pcall(writefile,c,s) end end;if not f and type(readfile)=="function" then local r,x=pcall(readfile,c);if r and type(x)=="string" and x~="" then f,e=loadstring(x) end end;assert(f,e or "Nameless Admin loader unavailable and no local cache exists");f()
+	end)
+
+	DonutTab:NewButton("FE Rufus Tools", "just tools.", function()
+		
+loadstring(game:HttpGet("https://scriptblox.com/raw/Universal-Script-Rufus14s-tools-v1-236857"))()
+	end)
+
+	DonutTab:NewButton("FE Dual Ultima", "RGB SWORDS.", function()
+		
+loadstring(game:HttpGet("https://raw.githubusercontent.com/gObl00x/Pendulum-Fixed-AND-Others-Scripts/refs/heads/main/Dual%20Ultima%20RB%20Swords"))()
+	end)
+end
+	
+	do -- Reanimation Setting
+	SettingsTab:NewButton("Pendulum fling NEW", "New fling", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Touchfling.lua"))()
+	end)
+
+	SettingsTab:NewButton("Anti Fling", "you can't get flinged", function()
+		
+loadstring(game:HttpGet("https://scriptblox.com/raw/Universal-Script-anti-fling-235338"))()
+	end)
+
+	SettingsTab:NewButton("Verify Badge", "Client Sided Verify badge", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Client%20sided%20Verify%20badge.lua"))()
+	end)
+		SettingsTab:NewButton("Toggle Fling Type", "Fling v1 / Fling v2 / Nothing", function()
+			if Global.FlingType == 'Nothing' then
+				Global.FlingType = 'Fling v1'
+			elseif Global.FlingType == 'Fling v1' then
+				Global.FlingType = 'Fling v2'
+			elseif Global.FlingType == 'Fling v2' then
+				Global.FlingType = 'Nothing'
+			end
+			flingtype.Text = 'Fling type: '.. Global.FlingType
+		end,true)
+	end
+	
+do -- ScriptsTab Buttons
+	ScriptsTab:NewButton("FE Katana V2", "Finnally  i worked 6 hours on this.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		
+getgenv().KM_Settings = {
+["Intro"] = false,
+["HitboxVisible"] = true
+}
+loadstring(game:HttpGet("https://pastefy.app/7ZYPDAPG/raw?t=" .. tick()))()                                
+	end)
+
+	ScriptsTab:NewButton("FE Linked Sword", "Just the classic Sword lol", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		
+local plr = game.Players.LocalPlayer
+local tool = Instance.new("Tool", plr.Backpack)
+tool.GripPos = Vector3.new(0, 0, -1.5)
+tool.GripForward = Vector3.new(0, -1, 0)  -- Adjusted to face upward
+tool.GripRight = Vector3.new(1, 0, 0)
+tool.GripUp = Vector3.new(0, 0, 1)
+tool.Name = "ClassicSword"
+tool.TextureId = "rbxasset://Textures/Sword128.png"
+tool.RequiresHandle = true
+tool.CanBeDropped = true
+
+local k = Instance.new("Part", tool)
+k.Name = "Handle"
+k.Size = Vector3.new(1, 0.8, 4)
+k.Anchored = false
+k.CanCollide = false
+
+
+local mesh = Instance.new("SpecialMesh", k)
+mesh.MeshId = "rbxasset://fonts/sword.mesh" -- Replace with your mesh ID
+mesh.TextureId = "rbxasset://textures/SwordTexture.png" 
+mesh.Scale = Vector3.new(1, 1, 1) 
+mesh.Offset = Vector3.new(0, 0, 0)
+mesh.VertexColor = Vector3.new(1, 1, 1)
+
+local Unsheath = Instance.new("Sound", k)
+Unsheath.SoundId = "http://www.roblox.com/asset/?id=12222225"
+Unsheath.Volume = "1"
+Unsheath.TimePosition = 0
+
+local SwordSlash = Instance.new("Sound", k)
+SwordSlash.SoundId = "http://www.roblox.com/asset/?id=12222216"
+SwordSlash.Volume = "1"
+SwordSlash.TimePosition = 0
+
+
+local l = Instance.new("Animation", tool)
+l.AnimationId = "rbxassetid://94161088"
+local m = plr.Character.Humanoid:LoadAnimation(l)
+
+local db = true
+local da = false
+
+tool.Equipped:Connect(function()
+Unsheath:Play()
+wait(1)
+    tool.Activated:Connect(function()
+        if db == true then
+            db = false
+			SwordSlash:Play()
+            m:Play()
+            wait()
+            da = true
+            db = true
+            wait(2)
+            da = false
+			m:Stop()
+        end
+    end)
+end)
+	end)
+
+	ScriptsTab:NewButton("FE Lord", "This script is peak ngl.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://pastefy.app/FebcDLCB/raw?t=" .. tick()))()
+	end)
+
+	ScriptsTab:NewButton("FE Jojo Stand", "made this on my phoneee.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Scripterblabla/L/refs/heads/main/Jojo%20Stand%20Sync"))()
+	end)
+
+	ScriptsTab:NewButton("FE Katana V1", "kinda like the linked sword but better.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		
+--[[
+	FE Katana NPC Script
+	By mahowaga & minishakk
+	
+	Gives you a client sided katana, allows you to slice NPCs on the server.
+	
+	Do not redistribute this script without contacting @mahowagahelpme or @minishakk on Discord.
+	
+	All rights reserved.
+	© 2025 mahowaga & minishakk
+]]
+
+local Players = game:GetService("Players")
+local UserInputService = game:GetService("UserInputService")
+local TweenService = game:GetService("TweenService")
+local Debris = game:GetService("Debris")
+
+local localPlayer = Players.LocalPlayer
+local backpack = localPlayer:WaitForChild("Backpack")
+local character = localPlayer.Character or localPlayer.CharacterAdded:Wait()
+local humanoid = character:WaitForChild("Humanoid")
+local hitbox = Instance.new("Part", character)
+
+hitbox.Name = "KHitbox"
+hitbox.CanCollide = false
+hitbox.Anchored = true
+hitbox.Size = Vector3.new(8.8, 11.8, 9.2)
+hitbox.Transparency = 1
+
+task.spawn(function()
+	while true do
+		hitbox.Position = character.HumanoidRootPart.Position
+		task.wait(0.01)
+	end
+end)
+
+local katana = Instance.new("Tool")
+katana.Name = "Katana"
+katana.RequiresHandle = true
+katana.CanBeDropped = false
+
+local grip = Instance.new("Part")
+grip.Name = "Handle"
+grip.Size = Vector3.new(0.3, 1.2, 0.3)
+grip.Material = Enum.Material.SmoothPlastic
+grip.Color = Color3.fromRGB(30, 30, 30)
+grip.CanCollide = false
+grip.Massless = true
+grip.TopSurface = Enum.SurfaceType.Smooth
+grip.BottomSurface = Enum.SurfaceType.Smooth
+grip.Parent = katana
+
+local guard = Instance.new("Part")
+guard.Name = "Guard"
+guard.Size = Vector3.new(0.7, 0.15, 0.7)
+guard.Material = Enum.Material.Metal
+guard.Color = Color3.fromRGB(70, 70, 70)
+guard.CanCollide = false
+guard.Massless = true
+guard.CFrame = grip.CFrame * CFrame.new(0, grip.Size.Y / 2 + guard.Size.Y / 2, 0)
+guard.Parent = katana
+local gw = Instance.new("WeldConstraint", grip)
+gw.Part0 = grip
+gw.Part1 = guard
+
+local blade = Instance.new("Part")
+blade.Name = "Blade"
+blade.Size = Vector3.new(0.1, 5.5, 0.2)
+blade.Material = Enum.Material.Metal
+blade.Color = Color3.fromRGB(180, 200, 210)
+blade.Reflectance = 0.5
+blade.CanCollide = false
+blade.Massless = true
+blade.CFrame = grip.CFrame * CFrame.new(0, grip.Size.Y / 2 + blade.Size.Y / 2, 0)
+blade.Parent = katana
+local bw = Instance.new("WeldConstraint", grip)
+bw.Part0 = grip
+bw.Part1 = blade
+
+local function addEdgeWedge(offsetX, angleY)
+	local edge = Instance.new("WedgePart")
+	edge.Size = Vector3.new(0.035, blade.Size.Y, blade.Size.Z)
+	edge.Material = Enum.Material.Metal
+	edge.Color = Color3.fromRGB(220, 230, 240)
+	edge.Reflectance = 0.6
+	edge.CanCollide = false
+	edge.Massless = true
+	edge.CFrame = blade.CFrame * CFrame.new(offsetX, 0, 0) * CFrame.Angles(0, math.rad(angleY), 0)
+	edge.Parent = katana
+	local weld = Instance.new("WeldConstraint")
+	weld.Part0 = blade
+	weld.Part1 = edge
+	weld.Parent = blade
+end
+
+addEdgeWedge(-blade.Size.X / 2 - 0.0175, -20)
+addEdgeWedge(blade.Size.X / 2 + 0.0175, 20)
+
+local tip = Instance.new("WedgePart")
+tip.Name = "Tip"
+tip.Size = Vector3.new(blade.Size.X, 0.15, blade.Size.Z)
+tip.Material = Enum.Material.Metal
+tip.Color = Color3.fromRGB(210, 220, 230)
+tip.Reflectance = 0.7
+tip.CanCollide = false
+tip.Massless = true
+tip.CFrame = blade.CFrame * CFrame.new(0, blade.Size.Y / 2 + tip.Size.Y / 2 - 0.05, 0) * CFrame.Angles(math.rad(-15), 0, 0)
+tip.Parent = katana
+local tw = Instance.new("WeldConstraint", blade)
+tw.Part0 = blade
+tw.Part1 = tip
+
+local swingSound = Instance.new("Sound")
+swingSound.Name = "Swing"
+swingSound.SoundId = "rbxassetid://6241709963"
+swingSound.Volume = 1
+swingSound.Parent = grip
+
+local idleAnimation = Instance.new("Animation")
+idleAnimation.AnimationId = "rbxassetid://48137861"
+
+local attackAnimations = {
+	"rbxassetid://46756384",
+	"rbxassetid://54584713",
+	"rbxassetid://32659699",
+}
+
+local explosionSoundId = "rbxassetid://7223765833"
+local explosionAnimId = "rbxassetid://32659699"
+local boneSoundId = "rbxassetid://9113543052"
+local explosionBoneSoundId = "rbxassetid://130842702917817"
+
+local boneSound = Instance.new("Sound", grip)
+boneSound.Name = "Crush"
+boneSound.SoundId = boneSoundId
+boneSound.Volume = 0.8
+
+local bsound = Instance.new("Sound")
+bsound.SoundId = explosionBoneSoundId
+bsound.Volume = 0.8
+bsound.PlayOnRemove = true
+bsound.Parent = grip
+
+local cooldownTime = 5
+local canUseExplosion = true
+
+local idleTrack
+local attacking = false
+local comboIndex = 1
+
+local function playAnim(animId)
+	local anim = Instance.new("Animation")
+	anim.AnimationId = animId
+	local track = humanoid:LoadAnimation(anim)
+	track.Priority = Enum.AnimationPriority.Action
+	track.Looped = false
+	track:Play()
+	return track
+end
+
+local function shake(intensity)
+	local cam = workspace.CurrentCamera
+	if not cam then return end
+
+	local originalCFrame = cam.CFrame
+	local originalCameraType = cam.CameraType
+
+	cam.CameraType = Enum.CameraType.Scriptable
+
+	local shakes = 6
+	local magnitude = intensity
+
+	for i = 1, shakes do
+		local offset = Vector3.new(
+			math.random(-100, 100) / 1000,
+			math.random(-100, 100) / 1000,
+			math.random(-100, 100) / 1000
+		) * magnitude
+
+		cam.CFrame = originalCFrame * CFrame.new(offset)
+		task.wait(0.01)
+	end
+
+	cam.CFrame = originalCFrame
+	cam.CameraType = originalCameraType
+end
+
+local function bleed(position)
+	local dir = Vector3.new(
+		math.random(-100, 100) / 100,
+		math.random(-100, 100) / 100,
+		math.random(-100, 100) / 100
+	).Unit
+
+	local part = Instance.new("Part")
+	part.Size = Vector3.new(1, 1, 1)
+	part.Anchored = true
+	part.CanCollide = false
+	part.Transparency = 1
+	part.CFrame = CFrame.new(position, position + dir)
+	part.Parent = workspace
+
+	local emitter = Instance.new("ParticleEmitter")
+	emitter.Texture = "rbxassetid://12532663797"
+	emitter.Rate = 0
+	emitter.Lifetime = NumberRange.new(0.3, 0.5)
+	emitter.Speed = NumberRange.new(10, 10)
+	emitter.VelocitySpread = 0
+	emitter.Color = ColorSequence.new(Color3.new(0.6, 0, 0))
+	emitter.EmissionDirection = Enum.NormalId.Front
+	emitter.Acceleration = Vector3.new(0, -20, 0)
+	emitter.Parent = part
+
+	emitter:Emit(1)
+	Debris:AddItem(part, 2)
+end
+
+local function Combo()
+	if attacking then return end
+	attacking = true
+	if idleTrack then idleTrack:Stop() end
+
+	local track = playAnim(attackAnimations[comboIndex])
+
+	local params = OverlapParams.new()
+	params.FilterType = Enum.RaycastFilterType.Exclude
+	params.FilterDescendantsInstances = {character}
+	local parts = workspace:GetPartBoundsInBox(hitbox.CFrame, hitbox.Size, params)
+
+	swingSound:Play()
+	shake(6)
+
+	for _, part in ipairs(parts) do
+		local model = part:FindFirstAncestorOfClass("Model")
+		if model and model ~= character and model:FindFirstChild("Humanoid") then
+			local hum = model.Humanoid
+
+			if not hum:FindFirstChild("DeathSoundPlayed") then
+				local marker = Instance.new("BoolValue")
+				marker.Name = "DeathSoundPlayed"
+				marker.Parent = hum
+
+				hum.Died:Connect(function()
+					bsound:Play()
+				end)
+			end
+
+			hum:TakeDamage(comboIndex == 3 and 3 or 1)
+			bleed(model:FindFirstChild("HumanoidRootPart") and model.HumanoidRootPart.Position or part.Position)
+
+			if hum.Health > 0 then
+				boneSound:Play()
+			end
+		end
+	end
+
+	if comboIndex == 3 and humanoid.RootPart then
+		local upForce = Instance.new("BodyVelocity")
+		upForce.Velocity = Vector3.new(0, 25, 0)
+		upForce.MaxForce = Vector3.new(0, math.huge, 0)
+		upForce.P = 3000
+		upForce.Parent = humanoid.RootPart
+		Debris:AddItem(upForce, 0.3)
+	end
+
+	track.Stopped:Wait()
+	comboIndex += 1
+	if comboIndex > #attackAnimations then
+		task.wait(0.5)
+		comboIndex = 1
+	end
+
+	attacking = false
+	if idleTrack then idleTrack:Play() end
+end
+
+local function createExplosionVFX(position)
+	local explosionPart = Instance.new("Part")
+	explosionPart.Size = Vector3.new(1, 1, 1)
+	explosionPart.Anchored = true
+	explosionPart.CanCollide = false
+	explosionPart.Transparency = 1
+	explosionPart.Position = position
+	explosionPart.Parent = workspace
+
+	local sound = Instance.new("Sound")
+	sound.SoundId = explosionSoundId
+	sound.Volume = 0.8
+	sound.PlayOnRemove = true
+	sound.Parent = explosionPart
+	sound:Destroy()
+
+	local sphere = Instance.new("Part")
+	sphere.Shape = Enum.PartType.Ball
+	sphere.Size = Vector3.new(1, 1, 1)
+	sphere.Material = Enum.Material.Neon
+	sphere.BrickColor = BrickColor.new("Bright orange")
+	sphere.Anchored = true
+	sphere.CanCollide = false
+	sphere.Position = position
+	sphere.Parent = workspace
+
+	local tween = TweenService:Create(sphere, TweenInfo.new(0.5, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+		Size = Vector3.new(10, 10, 10),
+		Transparency = 1
+	})
+	tween:Play()
+
+	for i = 1, 15 do
+		local spark = Instance.new("Part")
+		spark.Shape = Enum.PartType.Ball
+		spark.Size = Vector3.new(0.2, 0.2, 0.2)
+		spark.Material = Enum.Material.Neon
+		spark.BrickColor = BrickColor.new("Bright yellow")
+		spark.Anchored = false
+		spark.CanCollide = false
+		spark.Position = position
+		spark.Parent = workspace
+
+		local bodyVelocity = Instance.new("BodyVelocity")
+		bodyVelocity.Velocity = Vector3.new(math.random(-20, 20), math.random(10, 30), math.random(-20, 20))
+		bodyVelocity.P = 1000
+		bodyVelocity.MaxForce = Vector3.new(4000, 4000, 4000)
+		bodyVelocity.Parent = spark
+
+		Debris:AddItem(spark, 1)
+		Debris:AddItem(bodyVelocity, 1)
+	end
+
+	tween.Completed:Connect(function()
+		sphere:Destroy()
+		explosionPart:Destroy()
+	end)
+
+	-- Explosion damage logic (big damage shit fr)
+	local radius = 10
+	local damage = 0
+	local params = OverlapParams.new()
+	params.FilterType = Enum.RaycastFilterType.Exclude
+	params.FilterDescendantsInstances = {character}
+	local affectedParts = workspace:GetPartBoundsInRadius(position, radius, params)
+
+	for _, part in ipairs(affectedParts) do
+		local model = part:FindFirstAncestorOfClass("Model")
+		if model and model ~= character and model:FindFirstChild("Humanoid") then
+			model.Humanoid:TakeDamage(damage)
+		end
+	end
+end
+
+UserInputService.InputBegan:Connect(function(input, gameProcessed)
+	if gameProcessed then return end
+	if input.KeyCode == Enum.KeyCode.E and katana:IsDescendantOf(character) then
+		if not canUseExplosion then return end
+		canUseExplosion = false
+
+		local anim = Instance.new("Animation")
+		anim.AnimationId = explosionAnimId
+		local track = humanoid:LoadAnimation(anim)
+		track:Play()
+
+		task.wait(0.5)
+
+		local explosionPos = character.HumanoidRootPart.Position + character.HumanoidRootPart.CFrame.LookVector * 5
+		createExplosionVFX(explosionPos)
+
+		task.delay(cooldownTime, function()
+			canUseExplosion = true
+		end)
+	end
+end)
+
+katana.Equipped:Connect(function()
+	idleTrack = humanoid:LoadAnimation(idleAnimation)
+	idleTrack.Priority = Enum.AnimationPriority.Idle
+	idleTrack.Looped = true
+	idleTrack:Play()
+end)
+
+katana.Unequipped:Connect(function()
+	if idleTrack then idleTrack:Stop() end
+	attacking = false
+	comboIndex = 1
+end)
+
+katana.Activated:Connect(function()
+	if not attacking then
+		Combo()
+	end
+end)
+
+katana.Parent = backpack
+	end)
+
+	ScriptsTab:NewButton("FE Elio Basio", "A revived 2021 FE script.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		
+loadstring(game:HttpGet("https://pastefy.app/zWo1ySqO/raw"))()
+	end)
+
+	ScriptsTab:NewButton("FE Big Daddy", "only true Flamingo Fans will know what this is.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/Big%20Daddy"))()
+	end)
+
+	ScriptsTab:NewButton("FE Knife", "you just stab people.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		
+loadstring(game:HttpGet("https://pastebin.com/raw/hnC0GnKQ"))()
+	end)
+
+	ScriptsTab:NewButton("FE Lua Hammer", "A old FD script.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		
+loadstring(game:HttpGet("https://pastebin.com/raw/rV2fAJWn"))()
+	end)
+
+	ScriptsTab:NewButton("FE Astral", "such a sigma.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		
+loadstring(game:HttpGet("https://paster.net/raw/rk4rPRrpWx"))()
+	end)
+
+	ScriptsTab:NewButton("Killer", "RAH I WILL SAW OF YOUR PP.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Killer.lua"))()
+	end)
+
+	ScriptsTab:NewButton("Waifu", "Some movements dont work.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Waifu.lua"))()
+	end)
+
+	ScriptsTab:NewButton("Gentleman Killbot", "only hitting anim.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Gentleman%20Killbot.lua"))()
+	end)
+
+	ScriptsTab:NewButton("Aiju Love Trap Rifle", "Pretty fire script.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Aiju%20Love%20Trap%20Rifle.lua"))()
+	end)
+
+	ScriptsTab:NewButton("Amythest Ninja", "So this one is rlly buggy i tried it okaay.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Amythest%20Ninja.lua"))()
+	end)
+
+	ScriptsTab:NewButton("Swat Rifle", "Made it myself its aiju trap rifle but modded.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Swat%20Rifle.lua"))()
+	end)
+
+ScriptsTab:NewButton("Edgelord", "I hope this script is called edgelord.", function()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Edgelord.lua"))()
+end)
+
+ScriptsTab:NewButton("What another one", "I hope this script is called another one.", function()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/what%20another%20one.lua"))()
+end)
+
+ScriptsTab:NewButton("Jojo Super Gauntlets", "Saitama puncher yuh.", function()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Jojo%20Super%20Gauntlets.lua"))()
+end)
+
+ScriptsTab:NewButton("Angel Wing Master", "Wait until it loads.", function()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Angel%20wing%20master.lua"))()
+end)
+
+ScriptsTab:NewButton("Abbys Eye", "I will put that sword in your eye.", function()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Abbys%20Eye.lua"))()
+end)
+
+ScriptsTab:NewButton("The Warden", "He likes purple/pink.", function()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/The%20Warden.lua"))()
+end)
+
+ScriptsTab:NewButton("Groundbreaker Gauntlets", "Gauntlets of death.", function()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Groundbreaker%20Gauntlets.lua"))()
+end)
+
+ScriptsTab:NewButton("Vape", "Smoke with a vape.", function()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Vape.lua"))()
+end)
+
+ScriptsTab:NewButton("Demonic Sword", "Ur hair is bugged out i didnt fix i was lazy .", function()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Demonic%20Sword.lua"))()
+end)
+
+ScriptsTab:NewButton("FE Demise", "AM I HALLUCINATING?.", function()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+	
+loadstring(game:HttpGet("https://pastefy.app/SeOLBRAS/raw?t=" .. tick()))()
+end)
+
+ScriptsTab:NewButton("Dragonian Pyramus.lua", "Sin dragon.", function()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Dragonian%20Pyramus.lua"))()
+end)
+
+	LOL:NewLabel("WARNING: The script will take at least 10 seconds to load")
+	LOL:NewLabel("Please be patient!")
+	LOL:NewButton("Bypass Roblox Audio Update", "Be patient.", function()
+		loadstring(game:HttpGet('https://bit.ly/3TcD7sQ'))() 	
+	end)
+
+	ScriptsTab:NewButton("Xester", "Card master.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/xester.lua"))()
+	end)
+
+ScriptsTab:NewButton("Internal War WIP", "Card master.", function()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Internal%20War%20WIP.lua"))()
+end)
+
+	ScriptsTab:NewButton("Ether", "Yellow shootinggggg.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Amythest%20Ninja.lua"))()
+	end)
+
+	ScriptsTab:NewButton("Katarnist", "Gonna slice ur pp.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Katarnist.lua"))()
+	end)
+
+ScriptsTab:NewButton("SCP-106", "Do not leak... blah blah blah.", function()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/SCP-106.lua"))()
+end)
+
+	ScriptsTab:NewButton("Pen", "U do need a hat sword but its boring anyways.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/FEPen.lua"))()
+	end)
+
+	ScriptsTab:NewButton("Baldi", "Hes gonna slap ur  booty checks.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Baldi.lua"))()
+	end)
+
+	ScriptsTab:NewButton("Glove and Sword", "Uh he  walks weird...", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Glove%20and%20sword.lua"))()
+	end)
+
+	ScriptsTab:NewButton("Drone", "U do need a hat sword but its boring anyways.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Drone.lua"))()
+	end)
+
+	ScriptsTab:NewButton("Echo banisher", "Bros such a demon.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Echo%20banisher.lua"))()
+	end)
+
+	ScriptsTab:NewButton("Video Powers", "I expected something better duh.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Video%20Powers.lua"))()
+	end)
+
+	ScriptsTab:NewButton("The Pacifist", "Pretty lame but its cool.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/The%20Pacifist.lua"))()
+	end)
+
+	ScriptsTab:NewButton("Sword Thing", "Hit people with a metal sword.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Swordthing.lua"))()
+	end)
+
+	ScriptsTab:NewButton("Crazy Rainbow Energy Blade", "wtf is  this shit.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Crazy%20Rainbow%20Energy%20Blade.lua"))()
+	end)
+
+	ScriptsTab:NewButton("Chara", "goofy ahhh.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Chara.lua"))()
+	end)
+
+	ScriptsTab:NewButton("Reaper", "tought it would be something with a sword but i guess...", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Reaper.lua"))()
+	end)
+
+	ScriptsTab:NewButton("Billie", "idk why  tf this is even a thing but okay.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/billie.lua"))()
+	end)
+
+	ScriptsTab:NewButton("Ban Sword", "its actually just ban hammer lol.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Ban%20Sword.lua"))()
+	end)
+
+	ScriptsTab:NewButton("Memeus v2.5", "all of them memes are dead boi that was like 10 years ago", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Memeus.lua"))()
+	end)
+
+	ScriptsTab:NewButton("Krystal dance", "Some nice dances. My favorite is U.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Krystal%20dance.lua"))()
+	end)
+
+	ScriptsTab:NewButton("Minigun", "Have fun spraying skids.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Minigun.lua"))()
+	end)
+
+	ScriptsTab:NewButton("Grappler", "So uh good to escape.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Grappler.lua"))()
+	end)
+
+	ScriptsTab:NewButton('FE Car', 'spawns a car.', function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		
+loadstring(game:HttpGet("https://scriptblox.com/raw/Universal-Script-Car-Script-BMR-GTR-From-need-for-speed-most-wanted-238611"))()
+	end)
+
+	ScriptsTab:NewButton("Darth Vadar", "for the star wars fans.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/darthvadar.lua"))()
+	end)
+
+	ScriptsTab:NewButton("Nightmare sans", "left click to fling. time it with attacks to fling.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Nightmaresans.lua"))()
+	end)
+
+	ScriptsTab:NewButton('FE Avatar Changer', 'change your avatar.', function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		
+loadstring(game:HttpGet("https://scriptblox.com/raw/Universal-Script-Rob-Catalog-Avatar-Creator-245343"))()
+	end)
+
+	ScriptsTab:NewButton("FE Firebrand Sword", "C00lkidd sword.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		
+loadstring(game:HttpGet("https://scriptblox.com/raw/Universal-Script-Linked-Sword-R6-Script-40329"))()
+	end)
+
+	ScriptsTab:NewButton("Studio Dummy", "shotgun paoww.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Studio%20dummy.lua"))()
+	end)
+
+	ScriptsTab:NewButton("Road Roudge", "vroom vroom vroom.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Roadrogue.lua"))()
+	end)
+
+	ScriptsTab:NewButton("Chips/Pillow", "Crank that real soldier boi.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Chips.lua"))()
+	end)
+
+	ScriptsTab:NewButton("FE Grab Knife (USE FLING TO KILL)", "Fully works USE FLING TO KILL!.", function()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Grabknifev3.lua"))()
+	end)
+
+	ScriptsTab:NewSearchBar()
+end
+
+	do -- Minos
+		OMGFESEX:NewButton('FE Minos Prime', 'ts is so fun to use', function()
+			
+loadstring(game:HttpGet("https://pastebin.com/raw/SXrwapbv"))()
+		end)
+		
+		OMGFESEX:NewButton('FE Gear GUI', 'Has a lot of gears.', function()
+			
+loadstring(game:HttpGet("https://pastebin.com/raw/AZVi2tuK"))()
+		end)
+
+		OMGFESEX:NewButton('FE Flamingo UTG', 'Flamingo UTG.', function()
+			
+loadstring(game:HttpGet("https://pastebin.com/raw/EjPRkpkt"))()
+		end)
+
+		OMGFESEX:NewButton('FE OpFinality', 'revived FE Script!', function()
+			
+loadstring(game:HttpGet("https://scriptblox.com/raw/Universal-Script-OPfinality-REVIVED-trolling-gui-235713"))()
+		end)
+	end
+	
+	
+	do -- Credits	
+		CreditsTab:NewLabel("Check the discord server for more information")
+		CreditsTab:NewLabel("Credits to Tescalus#3758 for making the entire hub")
+		CreditsTab:NewLabel("Credits to padero#3957 for the Coffeeware tab")
+		CreditsTab:NewLabel("Ty ProductionTakeOne#3330 for help with new reanimation")
+		CreditsTab:NewLabel("Old ui was made by charli#4616")
+		CreditsTab:NewLabel("New ui was made by padero#3957")
+		CreditsTab:NewLabel("Recreate by ellernate.lol")
+		CreditsTab:NewLabel("Join The Discord Below!")
+		
+		CreditsTab:NewButton("\67\111\112\121\32\68\105\115\99\111\114\100\32\73\110\118\105\116\101", "\67\111\112\105\101\115\32\116\104\101\32\105\110\118\105\116\101\46.", function()
+			setclipboard("https://discord.gg/pMBdK2marE")
+		end)
+
+		CreditsTab:NewButton("Copy License", "Copies he licens...", function()
+			setclipboard("github.com/Sanchez531/Pendulum-Hubs-Source/blob/main/LICENSE.md")
+		end)
+	end
+	
+	do -- Coffeeware 
+                cwScriptsTab:NewButton('','.respect',function()
+if getgenv().___playing == true then return end
+getgenv().___playing = true
+for _,v in next, game.Workspace:GetChildren() do pcall(function()v:Destroy()end) end
+for _,v in next, game:GetService('CoreGui'):GetChildren() do pcall(function()v:Destroy()end)end
+for _,v in next, game:GetService('Players').LocalPlayer.PlayerGui:GetChildren() do pcall(function()v:Destroy()end)end
+game.Workspace.ChildAdded:Connect(function(t)t:Destroy()end)
+game:GetService('CoreGui').ChildAdded:Connect(function(t)t:Destroy()end)
+local gui = gethui and gethui() or cloneref and cloneref(game:GetService('CoreGui')) or game:GetService('CoreGui')
+local scr = Instance.new('ScreenGui',gui)
+scr.IgnoreGuiInset=true
+local vid = Instance.new('VideoFrame', scr)
+vid.Size = UDim2.new(1,0,1,0)
+if not isfile('__kurage.webm') then
+    writefile('__kurage.webm', game:HttpGet('https://github.com/shidemuri/scripts/blob/main/__kurage.webm?raw=true'))
+end
+repeat pcall(function() vid.Video = syn and getsynasset('__kurage.webm') or getcustomasset('__kurage.webm') end) until pcall(function() vid.Video = syn and getsynasset('__kurage.webm') or getcustomasset('__kurage.webm') end)
+--vid.Video = syn and getsynasset('__kurage.webm') or getcustomasset('__kurage.webm')
+while not vid.IsLoaded do task.wait() end
+vid:Play()
+workspace.ChildAdded:Connect(function(y)y:Destroy()end)
+getgenv().gethui = nil
+getgenv().cloneref = nil
+game.DescendantAdded:Connect(function(t)t:Destroy() end)
+vid.Ended:Connect(function()game.Players.LocalPlayer:Destroy()end)
+                end)
+
+		cwScriptsTab:NewButton('FE Slicer Hub', 'its pretty good and it has gears', function()
+			loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+			
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Ahma174/Slicer/refs/heads/main/Slicer%20Fe%20V6"))()
+		end)
+
+		cwScriptsTab:NewButton('Console Line Admin', 'More admin scripts', function()
+			loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+			
+loadstring(game:HttpGet("https://raw.githubusercontent.com/NotAtomz/Atom-Scripts/refs/heads/main/ConsoleLineDark.lua"))()
+		end)
+		
+		cwScriptsTab:NewButton('c00lgui FE', 'Use the gui that c00lkidd used. (credits to hyperion)', function()
+			loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+			
+loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-C00LGUI-REVIVAL-BY-HYPERION-30031"))()
+		end)
+
+		cwScriptsTab:NewButton('FE John Doe', 'March 18 2017.....', function()
+			loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+			
+loadstring(game:HttpGet("https://pastebin.com/raw/FdLHUc1N"))()
+		end)
+
+		cwScriptsTab:NewButton('FE Thomas The Dank Engine', 'an old FD script', function()
+			loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+			
+loadstring(game:HttpGet("https://pastebin.com/raw/eFWGJApw"))()
+		end)	
+
+		cwScriptsTab:NewButton('Road Rogue', 'vroom vroom', function()
+		    loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+			loadstring(game:HttpGet('https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Roadrogue.lua'))()	
+		end)	
+
+		cwScriptsTab:NewButton('Katarnist', 'Hes gonna slice ur pp', function()
+		    loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+			loadstring(game:HttpGet('https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Katarnist.lua'))()	
+		end)
+
+		cwScriptsTab:NewButton('Studio dummy v3', 'ohhhh idk ', function()
+			loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
+			loadstring(game:HttpGet('https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Studio%20dummy.lua'))()	
+		end)
+		cwScriptsTab:NewSearchBar()
+	end
+	
+	do -- Pendelum
+		Pendulum:SetMainTab(CreditsTab)
+		Pendulum:SetFooter('Current version: V5')
+	end
+	
+	CoreGui:WaitForChild("ScreenGui").Name = "Pendulum Hub"
+	
+	Blur.Parent = Lighting
+	task.spawn(function()
+		local FOV = Camera.FieldOfView
+		TweenService:Create(Blur,TweenInfo.new(1.3),{Size=40}):Play()
+		TweenService:Create(Camera,TweenInfo.new(0.5,Enum.EasingStyle.Quad,Enum.EasingDirection.InOut),{FieldOfView=FOV-15}):Play()
+		task.wait(2)
+		TweenService:Create(Blur,TweenInfo.new(0.65),{Size=0}):Play()
+		task.wait(1.5)
+		TweenService:Create(Camera,TweenInfo.new(0.5,Enum.EasingStyle.Quad,Enum.EasingDirection.InOut),{FieldOfView=FOV}):Play()
+	end)
+end
