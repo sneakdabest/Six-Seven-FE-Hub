@@ -1,7 +1,7 @@
 game:GetService("StarterGui"):SetCore("SendNotification", { 
-	Title = "Freddy";
+	Title = "Admin67";
 	Text = "Loaded. Now Go Rekt da kids.";
-	Icon = "rbxthumb://type=Asset&id=179446620&w=150&h=150"})
+	Icon = "rbxthumb://type=Asset&id=122307476290049&w=150&h=150"})
 Duration = 15
 
 local Global = getgenv and getgenv() or _G
