@@ -1,7 +1,7 @@
 game:GetService("StarterGui"):SetCore("SendNotification", { 
-	Title = "Admin";
+	Title = "Freddy";
 	Text = "Loaded. Now Go Rekt da kids.";
-	Icon = "rbxthumb://type=Asset&id=122307476290049&w=150&h=150"})
+	Icon = "rbxthumb://type=Asset&id=179446620&w=150&h=150"})
 Duration = 15
 
 local Global = getgenv and getgenv() or _G
@@ -786,7 +786,8 @@ end)
 ScriptsTab:NewButton("Internal War WIP", "Card master.", function()
 	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
 	loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
-	loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Internal%20War%20WIP.lua"))()
+	
+loadstring(game:HttpGet("https://pastebin.com/raw/WcF4iqvV"))()
 end)
 
 	ScriptsTab:NewButton("Ether", "Yellow shootinggggg.", function()
