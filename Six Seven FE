@@ -1,3 +1,10 @@
+game:GetService("StarterGui"):SetCore("SendNotification", { 
+	Title = "Admin";
+	Text = "Loaded. Now Go Rekt da kids.";
+	Icon = "rbxthumb://type=Asset&id=122307476290049&w=150&h=150"})
+Duration = 15
+
+
 local Global = getgenv and getgenv() or _G
 local setclipboard = setclipboard or print
 Global.Reanimation = Global.Reanimation or "PermaDeath"
@@ -1098,8 +1105,3 @@ loadstring(game:HttpGet("https://pastebin.com/raw/eFWGJApw"))()
 	end)
 end
 
-game:GetService("StarterGui"):SetCore("SendNotification", { 
-	Title = "Admin";
-	Text = "Loaded. Now Go Rekt da kids.";
-	Icon = "rbxthumb://type=Asset&id=122307476290049&w=150&h=150"})
-Duration = 15
