@@ -123,7 +123,7 @@ end
 
 	SettingsTab:NewButton("Anti Fling", "you can't get flinged", function()
 		
-loadstring(game:HttpGet("https://scriptblox.com/raw/Universal-Script-anti-fling-235338"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/HarcangiRobloxProjects/AntiFling/refs/heads/main/antifling.lua"))()
 	end)
 
 	SettingsTab:NewButton("Click Fling", "Very good for scripts that has you shoot", function()
