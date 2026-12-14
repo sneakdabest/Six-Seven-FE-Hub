@@ -673,10 +673,10 @@ loadstring(game:HttpGet("https://paster.net/raw/rk4rPRrpWx"))()
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Killer.lua"))()
 	end)
 
-	ScriptsTab:NewButton("Waifu", "Some movements dont work.", function()
+	ScriptsTab:NewButton("FE Jeff The Killer", "Survival Jeff the killer.", function()
 		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
-		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Waifu.lua"))()
+		loadstring(game:HttpGet("https://pastebin.com/raw/nNztpgsU"))()
 	end)
 
 	ScriptsTab:NewButton("Gentleman Killbot", "only hitting anim.", function()
