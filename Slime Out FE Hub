@@ -961,7 +961,7 @@ loadstring(game:HttpGet("https://scriptblox.com/raw/Universal-Script-Linked-Swor
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Chips.lua"))()
 	end)
 
-	ScriptsTab:NewButton("FE Grab Knife (USE FLING TO KILL)", "Fully works USE FLING TO KILL!.", function()
+	ScriptsTab:NewButton("FE Grab Knife", "you can be like those SS YouTubers.", function()
 		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Grabknifev3.lua"))()
@@ -1105,4 +1105,3 @@ loadstring(game:HttpGet("https://pastebin.com/raw/eFWGJApw"))()
 		TweenService:Create(Camera,TweenInfo.new(0.5,Enum.EasingStyle.Quad,Enum.EasingDirection.InOut),{FieldOfView=FOV}):Play()
 	end)
 end
-
