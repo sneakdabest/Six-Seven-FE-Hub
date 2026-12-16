@@ -1,6 +1,6 @@
 game:GetService("StarterGui"):SetCore("SendNotification", { 
-	Title = "Admin";
-	Text = "Loaded. Now Go Rekt da kids.";
+	Title = "Sammy";
+	Text = "New Update +Jeff the killer +RoXploit +Name Change.";
 	Icon = "rbxthumb://type=Asset&id=122307476290049&w=150&h=150"})
 Duration = 15
 
@@ -27,7 +27,7 @@ local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/shide
 if not game:IsLoaded() then game.Loaded:Wait() end
 
 do -- UI
-	local Pendulum = Library:New("SIX SEVEN FE Hub")
+	local Pendulum = Library:New("Project Slime Out")
 	local SettingsTab = Pendulum:NewTab("Settings")
 	local CreditsTab = Pendulum:NewTab("Credits")
 	local OMGFESEX = Pendulum:NewTab("More Scripts")
@@ -111,7 +111,7 @@ local u="https://gitlab.com/ltseverydayyou/Nameless-Admin/-/raw/main/Source.lua"
 loadstring(game:HttpGet("https://scriptblox.com/raw/Universal-Script-Rufus14s-tools-v1-236857"))()
 	end)
 
-	DonutTab:NewButton("FE Dual Ultima", "RGB SWORDS.", function()
+	DonutTab:NewButton("FE Dual Ultima", "Funny Swords.", function()
 		
 loadstring(game:HttpGet("https://raw.githubusercontent.com/gObl00x/Pendulum-Fixed-AND-Others-Scripts/refs/heads/main/Dual%20Ultima%20RB%20Swords"))()
 	end)
@@ -227,7 +227,7 @@ end)
 		loadstring(game:HttpGet("https://pastefy.app/FebcDLCB/raw?t=" .. tick()))()
 	end)
 
-	ScriptsTab:NewButton("FE Jojo Stand", "made this on my phoneee.", function()
+	ScriptsTab:NewButton("FE Jojo Stand", "I SLIMED GOJO WITH THIS.", function()
 		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
 		
@@ -660,14 +660,14 @@ loadstring(game:HttpGet("https://pastebin.com/raw/hnC0GnKQ"))()
 loadstring(game:HttpGet("https://pastebin.com/raw/rV2fAJWn"))()
 	end)
 
-	ScriptsTab:NewButton("FE Astral", "such a sigma.", function()
+	ScriptsTab:NewButton("FE Astral", "such a sigmal.", function()
 		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
 		
 loadstring(game:HttpGet("https://paster.net/raw/rk4rPRrpWx"))()
 	end)
 
-	ScriptsTab:NewButton("Killer", "RAH I WILL SAW OF YOUR PP.", function()
+	ScriptsTab:NewButton("Killer", "OMG ITS THE BOOGEYMAN.", function()
 		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Killer.lua"))()
@@ -679,10 +679,11 @@ loadstring(game:HttpGet("https://paster.net/raw/rk4rPRrpWx"))()
 		loadstring(game:HttpGet("https://pastebin.com/raw/nNztpgsU"))()
 	end)
 
-	ScriptsTab:NewButton("Gentleman Killbot", "only hitting anim.", function()
+	ScriptsTab:NewButton("FE RoXploit V6", "Only added this for the spider thing.", function()
 		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
-		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Gentleman%20Killbot.lua"))()
+		
+loadstring(game:HttpGet("https://scriptblox.com/raw/Universal-Script-RoXploit-by-KrystalTeam-9328"))()
 	end)
 
 	ScriptsTab:NewButton("The Angel", "An og UTG script", function()
@@ -766,7 +767,7 @@ ScriptsTab:NewButton("FE Demise", "AM I HALLUCINATING?.", function()
 loadstring(game:HttpGet("https://pastefy.app/SeOLBRAS/raw?t=" .. tick()))()
 end)
 
-ScriptsTab:NewButton("Dragonian Pyramus.lua", "Sin dragon.", function()
+ScriptsTab:NewButton("FE Sin Dragon", "Become the Sigma Dragon.", function()
 	loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
 	loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
 	loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Dragonian%20Pyramus.lua"))()
@@ -797,7 +798,7 @@ end)
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Amythest%20Ninja.lua"))()
 	end)
 
-	ScriptsTab:NewButton("Katarnist", "Gonna slice ur pp.", function()
+	ScriptsTab:NewButton("Katarnist", "Gonna slice ur head off.", function()
 		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Katarnist.lua"))()
