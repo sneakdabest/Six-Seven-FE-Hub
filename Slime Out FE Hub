@@ -1,7 +1,7 @@
 game:GetService("StarterGui"):SetCore("SendNotification", { 
-	Title = "Sammy";
-	Text = "New Update +Jeff the killer +RoXploit +Name Change.";
-	Icon = "rbxthumb://type=Asset&id=122307476290049&w=150&h=150"})
+	Title = "TeamBaconLeader";
+	Text = "New Update +Super Ring Parts.";
+	Icon = "rbxthumb://type=Asset&id=137672505116960&w=150&h=150"})
 Duration = 15
 
 
@@ -693,13 +693,14 @@ loadstring(game:HttpGet("https://scriptblox.com/raw/Universal-Script-RoXploit-by
 loadstring(game:HttpGet("https://raw.githubusercontent.com/gObl00x/Pendulum-Fixed-AND-Others-Scripts/refs/heads/main/The%20Angel"))()
 	end)
 
-	ScriptsTab:NewButton("Amythest Ninja", "So this one is rlly buggy i tried it okaay.", function()
+	ScriptsTab:NewButton("Super Ring Parts", "Cause mass destruction lol.", function()
 		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
-		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Amythest%20Ninja.lua"))()
+		
+loadstring(game:HttpGet("https://scriptblox.com/raw/Universal-Script-Super-Ring-Parts-By-Lukas-DEOBSFUCATED-229228"))()
 	end)
 
-	ScriptsTab:NewButton("Swat Rifle", "Basically aiju trap rifle but swat.", function()
+	ScriptsTab:NewButton("Swat Rifle", "OPEN UP.", function()
 		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Swat%20Rifle.lua"))()
