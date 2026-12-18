@@ -1,6 +1,6 @@
 game:GetService("StarterGui"):SetCore("SendNotification", { 
 	Title = "TeamBaconLeader";
-	Text = "New Update +Super Ring Parts.";
+	Text = "New Update +FancyKid GUI.";
 	Icon = "rbxthumb://type=Asset&id=137672505116960&w=150&h=150"})
 Duration = 15
 
@@ -944,10 +944,11 @@ loadstring(game:HttpGet("https://scriptblox.com/raw/Universal-Script-Rob-Catalog
 loadstring(game:HttpGet("https://scriptblox.com/raw/Universal-Script-Linked-Sword-R6-Script-40329"))()
 	end)
 
-	ScriptsTab:NewButton("Studio Dummy", "shotgun paoww.", function()
+	ScriptsTab:NewButton("FancyKid GUI", "Another UTG.", function()
 		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
-		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Studio%20dummy.lua"))()
+		
+loadstring(game:HttpGet("https://pastefy.app/fQOm36Ga/raw"))()
 	end)
 
 	ScriptsTab:NewButton("Road Roudge", "vroom vroom vroom.", function()
