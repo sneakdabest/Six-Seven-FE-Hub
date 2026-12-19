@@ -1,6 +1,6 @@
 game:GetService("StarterGui"):SetCore("SendNotification", { 
 	Title = "TeamBaconLeader";
-	Text = "New Update +FancyKid GUI.";
+	Text = "New Update +Fixed Grab Knife.";
 	Icon = "rbxthumb://type=Asset&id=137672505116960&w=150&h=150"})
 Duration = 15
 
@@ -966,7 +966,8 @@ loadstring(game:HttpGet("https://pastefy.app/fQOm36Ga/raw"))()
 	ScriptsTab:NewButton("FE Grab Knife", "you can be like those SS YouTubers.", function()
 		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
-		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Grabknifev3.lua"))()
+		
+loadstring(game:HttpGet("https://pastebin.com/raw/LPj54Uus"))()
 	end)
 
 	ScriptsTab:NewSearchBar()
