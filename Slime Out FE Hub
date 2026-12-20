@@ -1,6 +1,6 @@
 game:GetService("StarterGui"):SetCore("SendNotification", { 
 	Title = "TeamBaconLeader";
-	Text = "New Update +Fixed Grab Knife +Spider Bot.";
+	Text = "New Update +Fixed Grab Knife +Spider Bot +Atlas.";
 	Icon = "rbxthumb://type=Asset&id=137672505116960&w=150&h=150"})
 Duration = 15
 
@@ -1055,7 +1055,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/Ahma174/Slicer/refs/h
 loadstring(game:HttpGet("https://raw.githubusercontent.com/NotAtomz/Atom-Scripts/refs/heads/main/ConsoleLineDark.lua"))()
 		end)
 		
-		cwScriptsTab:NewButton('c00lgui FE', 'Use the gui that c00lkidd used. (credits to hyperion)', function()
+		cwScriptsTab:NewButton('c00lgui FE', 'Use the gui that c00lkidd use. (credits to hyperion)', function()
 			loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
 			
 loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-C00LGUI-REVIVAL-BY-HYPERION-30031"))()
@@ -1078,14 +1078,15 @@ loadstring(game:HttpGet("https://pastebin.com/raw/eFWGJApw"))()
 			loadstring(game:HttpGet('https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Roadrogue.lua'))()	
 		end)	
 
-		cwScriptsTab:NewButton('Katarnist', 'Hes gonna slice ur pp', function()
+		cwScriptsTab:NewButton('FE Katarnist', 'Hes gonna slice ur head off', function()
 		    loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
 			loadstring(game:HttpGet('https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Katarnist.lua'))()	
 		end)
 
-		cwScriptsTab:NewButton('Studio dummy v3', 'ohhhh idk ', function()
+		cwScriptsTab:NewButton('FE Altas', 'Attack on Albert ', function()
 			loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
-			loadstring(game:HttpGet('https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Studio%20dummy.lua'))()	
+			
+loadstring(game:HttpGet("https://pastefy.app/tEvSVCAm/raw"))()
 		end)
 		cwScriptsTab:NewSearchBar()
 	end
