@@ -944,7 +944,7 @@ loadstring(game:HttpGet("https://scriptblox.com/raw/Universal-Script-Rob-Catalog
 loadstring(game:HttpGet("https://scriptblox.com/raw/Universal-Script-Linked-Sword-R6-Script-40329"))()
 	end)
 
-	ScriptsTab:NewButton("Spider Bot", "RARE SCRIPT.", function()
+	ScriptsTab:NewButton("FE Spider Bot", "RARE SCRIPT.", function()
 		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/melanie198686-tech/PendulumHubV5/refs/heads/main/Notify%20Sound"))()
 		loadstring(game:HttpGet("https://raw.githubusercontent.com/melanie198686-tech/PendulumHub/refs/heads/main/Notify.lua"))()
 		
